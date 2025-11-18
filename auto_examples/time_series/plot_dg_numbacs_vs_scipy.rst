@@ -241,14 +241,14 @@ For this problem on this hardware, computing flow map and FTLE parallel in space
 
  .. code-block:: none
 
-    SciPy/NumPy flowmap and FTLE took 493.93187 seconds for 31 iterates
-    Mean time for SciPy/NumPy flowmap and FTLE -- 15.93329 seconds
+    SciPy/NumPy flowmap and FTLE took 242.72276 seconds for 31 iterates
+    Mean time for SciPy/NumPy flowmap and FTLE -- 7.82977 seconds
 
-    Scipy flowmap took 488.92 seconds for 31 iterates
-    Mean time for Scipy flowmap -- 15.772 seconds
+    Scipy flowmap took 239.99 seconds for 31 iterates
+    Mean time for Scipy flowmap -- 7.7415 seconds
 
-    NumPy ftle took 5.0114 seconds for 31 iterates
-    Mean time for NumPy ftle -- 0.16166 seconds
+    NumPy ftle took 2.7359 seconds for 31 iterates
+    Mean time for NumPy ftle -- 0.088256 seconds
 
 
 
@@ -326,20 +326,20 @@ For this problem on this hardware, computing flow map and FTLE parallel in space
 
  .. code-block:: none
 
-    Flowmap with warm-up took 0.15825 seconds
-    FTLE with warm-up took 0.00392 seconds
+    Flowmap with warm-up took 0.11213 seconds
+    FTLE with warm-up took 0.00165 seconds
 
-    NumbaCS flowmap and FTLE took 4.94441 for 31 iterates
-    Mean time for flowmap and FTLE -- 0.31021 seconds (w/ warmup)
-    Mean time for flowmap and FTLE -- 0.15941 seconds (w/o warmup)
+    NumbaCS flowmap and FTLE took 3.42189 for 31 iterates
+    Mean time for flowmap and FTLE -- 0.21859 seconds (w/ warmup)
+    Mean time for flowmap and FTLE -- 0.11027 seconds (w/o warmup)
 
-    NumbaCS flowmap_grid_2D took 4.80828 seconds for 31 iterates
-    Mean time for flowmap_grid_2D -- 0.15511 seconds (w/ warmup)
-    Mean time for flowmap_grid_2D -- 0.15500 seconds (w/o warmup)
+    NumbaCS flowmap_grid_2D took 3.38807 seconds for 31 iterates
+    Mean time for flowmap_grid_2D -- 0.10929 seconds (w/ warmup)
+    Mean time for flowmap_grid_2D -- 0.10920 seconds (w/o warmup)
 
-    NumbaCS ftle_grid_2D took 0.13613 seconds for 31 iterates
-    Mean time for ftle_grid_2D -- 0.00439 seconds (w/ warmup)
-    Mean time for ftle_grid_2D -- 0.00441 seconds (w/o warmup)
+    NumbaCS ftle_grid_2D took 0.03382 seconds for 31 iterates
+    Mean time for ftle_grid_2D -- 0.00109 seconds (w/ warmup)
+    Mean time for ftle_grid_2D -- 0.00107 seconds (w/o warmup)
 
 
 
@@ -392,8 +392,8 @@ negligible. This represents the theoretical speed-up.
  .. code-block:: none
 
                                      total time (n=31)                  speedup         speedup (n->inf)
-                  SciPy/NumPy                493.93187                       --                       --
-                      NumbaCS                  4.94441                     99.9                    99.95
+                  SciPy/NumPy                242.72276                       --                       --
+                      NumbaCS                  3.42189                    70.93                    71.01
 
 
 
@@ -443,7 +443,7 @@ Plot run-time
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (8 minutes 19.659 seconds)
+   **Total running time of the script:** (4 minutes 6.780 seconds)
 
 
 .. _sphx_glr_download_auto_examples_time_series_plot_dg_numbacs_vs_scipy.py:

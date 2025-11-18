@@ -167,9 +167,9 @@ Make first call to njit functions to show warm-up time.
 
  .. code-block:: none
 
-    Flowmap with warm-up took 2.37750 seconds
-    Cauchy green eigenvalues/vectors with warm-up took 0.03502 seconds
-    FTLE ridges with warm-up took 0.02028 seconds
+    Flowmap with warm-up took 1.75585 seconds
+    Cauchy green eigenvalues/vectors with warm-up took 0.02727 seconds
+    FTLE ridges with warm-up took 0.01973 seconds
 
 
 
@@ -266,15 +266,15 @@ Compute time series of FTLE and FTLE ridges, record times.
 
  .. code-block:: none
 
-    Full run for FTLE ridges (with warmup) took 48.87875 seconds for 21 iterates
-    Average time for flowmap, CG, and ridges (with warmup) was 2.32756 seconds
-    Average time for flowmap, CG, and ridges (without warmup) was 2.32230 seconds
-    First call to flowmap_grid_2D -- 2.37750 seconds (warmup)
-    Mean time for flowmap_grid_2D -- 2.26097 seconds (w/o warmup)
-    First call to C_eig_2D -- 0.03502 seconds (warmup)
-    Mean time for C_eig_2D -- 0.03834 seconds (w/o warmup)
-    First call to ftle_ordered_ridges -- 0.02028 seconds (warmup)
-    Mean time for ftle_ordered_ridges -- 0.02298 seconds (w/o warmup)
+    Full run for FTLE ridges (with warmup) took 36.10571 seconds for 21 iterates
+    Average time for flowmap, CG, and ridges (with warmup) was 1.71932 seconds
+    Average time for flowmap, CG, and ridges (without warmup) was 1.71514 seconds
+    First call to flowmap_grid_2D -- 1.75585 seconds (warmup)
+    Mean time for flowmap_grid_2D -- 1.66768 seconds (w/o warmup)
+    First call to C_eig_2D -- 0.02727 seconds (warmup)
+    Mean time for C_eig_2D -- 0.02978 seconds (w/o warmup)
+    First call to ftle_ordered_ridges -- 0.01973 seconds (warmup)
+    Mean time for ftle_ordered_ridges -- 0.01769 seconds (w/o warmup)
 
 
 
@@ -309,7 +309,7 @@ Plot the results.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 50.954 seconds)
+   **Total running time of the script:** (0 minutes 37.701 seconds)
 
 
 .. _sphx_glr_download_auto_examples_time_series_plot_qge_ridge_time_series.py:

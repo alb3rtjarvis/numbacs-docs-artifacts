@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:26.014** total execution time for 10 files **from auto_examples/ftle**:
+**01:17.258** total execution time for 10 files **from auto_examples/ftle**:
 
 .. container::
 
@@ -33,32 +33,32 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_ftle_plot_copernicus_globe_ftle.py` (``plot_copernicus_globe_ftle.py``)
-     - 00:26.014
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_ftle_plot_bickley_ftle.py` (``plot_bickley_ftle.py``)
-     - 00:00.000
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_ftle_plot_bickley_ftle_ridges.py` (``plot_bickley_ftle_ridges.py``)
-     - 00:00.000
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_ftle_plot_dg_ftle.py` (``plot_dg_ftle.py``)
-     - 00:00.000
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_ftle_plot_dg_ftle_ridges.py` (``plot_dg_ftle_ridges.py``)
-     - 00:00.000
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_ftle_plot_merra_ftle.py` (``plot_merra_ftle.py``)
-     - 00:00.000
-     - 0.0
-   * - :ref:`sphx_glr_auto_examples_ftle_plot_merra_ftle_ridges.py` (``plot_merra_ftle_ridges.py``)
-     - 00:00.000
+     - 00:22.865
      - 0.0
    * - :ref:`sphx_glr_auto_examples_ftle_plot_merra_globe_ftle.py` (``plot_merra_globe_ftle.py``)
-     - 00:00.000
+     - 00:13.636
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_ftle_plot_merra_ftle.py` (``plot_merra_ftle.py``)
+     - 00:11.529
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_ftle_plot_bickley_ftle_ridges.py` (``plot_bickley_ftle_ridges.py``)
+     - 00:10.953
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_ftle_plot_merra_ftle_ridges.py` (``plot_merra_ftle_ridges.py``)
+     - 00:08.365
      - 0.0
    * - :ref:`sphx_glr_auto_examples_ftle_plot_qge_ftle.py` (``plot_qge_ftle.py``)
-     - 00:00.000
+     - 00:03.209
      - 0.0
    * - :ref:`sphx_glr_auto_examples_ftle_plot_qge_ftle_ridges.py` (``plot_qge_ftle_ridges.py``)
-     - 00:00.000
+     - 00:03.123
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_ftle_plot_bickley_ftle.py` (``plot_bickley_ftle.py``)
+     - 00:02.404
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_ftle_plot_dg_ftle.py` (``plot_dg_ftle.py``)
+     - 00:00.602
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_ftle_plot_dg_ftle_ridges.py` (``plot_dg_ftle_ridges.py``)
+     - 00:00.573
      - 0.0

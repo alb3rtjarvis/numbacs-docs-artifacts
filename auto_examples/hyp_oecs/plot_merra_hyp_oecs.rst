@@ -299,7 +299,7 @@ Plot advected OECS at 0, 8, 16, and 24 hours after t0.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 12.000 seconds)
+   **Total running time of the script:** (0 minutes 8.783 seconds)
 
 
 .. _sphx_glr_download_auto_examples_hyp_oecs_plot_merra_hyp_oecs.py:

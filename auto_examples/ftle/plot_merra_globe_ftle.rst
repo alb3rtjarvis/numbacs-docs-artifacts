@@ -95,7 +95,7 @@ FTLE computation and integration span. Create interpolant and retrieve flow.
 .. GENERATED FROM PYTHON SOURCE LINES 53-60
 
 Create mesh on icosphere
---------------
+-------------------------
 Generate mesh on icosphere, find neighbors of each vertex, and compute
 displacements for each neighbor, Generally subdivides between 7 - 9 will
 be sufficient. 7 will be fastest but least accurate (166,382 intial conditions),
@@ -221,7 +221,7 @@ Plot
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 25.903 seconds)
+   **Total running time of the script:** (0 minutes 13.636 seconds)
 
 
 .. _sphx_glr_download_auto_examples_ftle_plot_merra_globe_ftle.py:

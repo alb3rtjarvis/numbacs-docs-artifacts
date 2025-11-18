@@ -229,7 +229,7 @@ advised but it is not a dependency so we simply use matplotlib.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 12.227 seconds)
+   **Total running time of the script:** (0 minutes 8.365 seconds)
 
 
 .. _sphx_glr_download_auto_examples_ftle_plot_merra_ftle_ridges.py:

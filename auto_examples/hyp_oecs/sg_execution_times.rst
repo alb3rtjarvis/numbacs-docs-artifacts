@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:35.229** total execution time for 6 files **from auto_examples/hyp_oecs**:
+**00:24.020** total execution time for 6 files **from auto_examples/hyp_oecs**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_hyp_oecs_plot_merra_hyp_oecs.py` (``plot_merra_hyp_oecs.py``)
-     - 00:12.000
+     - 00:08.783
      - 0.0
    * - :ref:`sphx_glr_auto_examples_hyp_oecs_plot_merra_ile.py` (``plot_merra_ile.py``)
-     - 00:07.364
+     - 00:05.135
      - 0.0
    * - :ref:`sphx_glr_auto_examples_hyp_oecs_plot_qge_hyp_oecs.py` (``plot_qge_hyp_oecs.py``)
-     - 00:06.595
+     - 00:04.768
      - 0.0
    * - :ref:`sphx_glr_auto_examples_hyp_oecs_plot_bickley_ile.py` (``plot_bickley_ile.py``)
-     - 00:03.937
+     - 00:02.251
      - 0.0
    * - :ref:`sphx_glr_auto_examples_hyp_oecs_plot_dg_ile.py` (``plot_dg_ile.py``)
-     - 00:03.726
+     - 00:02.205
      - 0.0
    * - :ref:`sphx_glr_auto_examples_hyp_oecs_plot_qge_ile.py` (``plot_qge_ile.py``)
-     - 00:01.606
+     - 00:00.877
      - 0.0

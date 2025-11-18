@@ -178,7 +178,7 @@ Plot the elliptic OECS over the IVD field.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 1.693 seconds)
+   **Total running time of the script:** (0 minutes 1.177 seconds)
 
 
 .. _sphx_glr_download_auto_examples_elliptic_oecs_plot_bickley_elliptic_oecs.py:

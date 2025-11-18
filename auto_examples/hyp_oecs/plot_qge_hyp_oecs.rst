@@ -252,7 +252,7 @@ Plot advected OECS at 0.00, 0.02, 0.04, and 0.06 units of time after t0.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 6.595 seconds)
+   **Total running time of the script:** (0 minutes 4.768 seconds)
 
 
 .. _sphx_glr_download_auto_examples_hyp_oecs_plot_qge_hyp_oecs.py:

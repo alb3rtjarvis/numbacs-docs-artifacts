@@ -209,7 +209,7 @@ Plot the results.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 23.163 seconds)
+   **Total running time of the script:** (0 minutes 19.512 seconds)
 
 
 .. _sphx_glr_download_auto_examples_hyp_lcs_plot_dg_hyp_lcs.py:

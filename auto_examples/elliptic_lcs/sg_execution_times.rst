@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**03:38.542** total execution time for 2 files **from auto_examples/elliptic_lcs**:
+**02:33.748** total execution time for 2 files **from auto_examples/elliptic_lcs**:
 
 .. container::
 
@@ -33,8 +33,8 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_elliptic_lcs_plot_bickley_elliptic_lcs.py` (``plot_bickley_elliptic_lcs.py``)
-     - 01:59.318
+     - 01:25.022
      - 0.0
    * - :ref:`sphx_glr_auto_examples_elliptic_lcs_plot_qge_elliptic_lcs.py` (``plot_qge_elliptic_lcs.py``)
-     - 01:39.224
+     - 01:08.727
      - 0.0

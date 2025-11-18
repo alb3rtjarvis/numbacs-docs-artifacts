@@ -102,7 +102,7 @@ FTLE computation and integration span. Create interpolant and retrieve flow.
 .. GENERATED FROM PYTHON SOURCE LINES 60-68
 
 Create mesh on icosphere
---------------
+-------------------------
 Generate mesh on icosphere, find neighbors of each vertex, compute
 displacements for each neighbor, and get masks for mesh.
 Generally subdivides between 7 - 9 will
@@ -227,7 +227,7 @@ Plot
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 26.014 seconds)
+   **Total running time of the script:** (0 minutes 22.865 seconds)
 
 
 .. _sphx_glr_download_auto_examples_ftle_plot_copernicus_globe_ftle.py:

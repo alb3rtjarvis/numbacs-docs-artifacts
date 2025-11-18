@@ -152,7 +152,7 @@ advised but it is not a dependency so we simply use matplotlib.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 7.364 seconds)
+   **Total running time of the script:** (0 minutes 5.135 seconds)
 
 
 .. _sphx_glr_download_auto_examples_hyp_oecs_plot_merra_ile.py:

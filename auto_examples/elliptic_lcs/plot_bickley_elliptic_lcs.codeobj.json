@@ -1276,6 +1276,34 @@
   {
    "is_class": false,
    "is_explicit": false,
+   "module": "matplotlib.colorizer",
+   "module_short": "matplotlib.colorizer",
+   "name": "ColorizingArtist.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
+   "module": "matplotlib",
+   "module_short": "matplotlib",
+   "name": "ColorizingArtist.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
+   "module": "matplotlib.colorizer",
+   "module_short": "matplotlib.colorizer",
+   "name": "_ScalarMappable.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
+   "module": "matplotlib",
+   "module_short": "matplotlib",
+   "name": "_ScalarMappable.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
    "module": "matplotlib.artist",
    "module_short": "matplotlib.artist",
    "name": "Artist.set_offsets"
@@ -1290,16 +1318,16 @@
   {
    "is_class": false,
    "is_explicit": false,
-   "module": "matplotlib.cm",
-   "module_short": "matplotlib.cm",
-   "name": "ScalarMappable.set_offsets"
+   "module": "matplotlib.colorizer",
+   "module_short": "matplotlib.colorizer",
+   "name": "_ColorizerInterface.set_offsets"
   },
   {
    "is_class": false,
    "is_explicit": false,
    "module": "matplotlib",
    "module_short": "matplotlib",
-   "name": "ScalarMappable.set_offsets"
+   "name": "_ColorizerInterface.set_offsets"
   }
  ],
  "scatter_in": [
@@ -1364,6 +1392,34 @@
   {
    "is_class": false,
    "is_explicit": false,
+   "module": "matplotlib.colorizer",
+   "module_short": "matplotlib.colorizer",
+   "name": "ColorizingArtist.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
+   "module": "matplotlib",
+   "module_short": "matplotlib",
+   "name": "ColorizingArtist.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
+   "module": "matplotlib.colorizer",
+   "module_short": "matplotlib.colorizer",
+   "name": "_ScalarMappable.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
+   "module": "matplotlib",
+   "module_short": "matplotlib",
+   "name": "_ScalarMappable.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
    "module": "matplotlib.artist",
    "module_short": "matplotlib.artist",
    "name": "Artist.set_offsets"
@@ -1378,16 +1434,16 @@
   {
    "is_class": false,
    "is_explicit": false,
-   "module": "matplotlib.cm",
-   "module_short": "matplotlib.cm",
-   "name": "ScalarMappable.set_offsets"
+   "module": "matplotlib.colorizer",
+   "module_short": "matplotlib.colorizer",
+   "name": "_ColorizerInterface.set_offsets"
   },
   {
    "is_class": false,
    "is_explicit": false,
    "module": "matplotlib",
    "module_short": "matplotlib",
-   "name": "ScalarMappable.set_offsets"
+   "name": "_ColorizerInterface.set_offsets"
   }
  ],
  "scatter_out": [
@@ -1452,6 +1508,34 @@
   {
    "is_class": false,
    "is_explicit": false,
+   "module": "matplotlib.colorizer",
+   "module_short": "matplotlib.colorizer",
+   "name": "ColorizingArtist.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
+   "module": "matplotlib",
+   "module_short": "matplotlib",
+   "name": "ColorizingArtist.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
+   "module": "matplotlib.colorizer",
+   "module_short": "matplotlib.colorizer",
+   "name": "_ScalarMappable.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
+   "module": "matplotlib",
+   "module_short": "matplotlib",
+   "name": "_ScalarMappable.set_offsets"
+  },
+  {
+   "is_class": false,
+   "is_explicit": false,
    "module": "matplotlib.artist",
    "module_short": "matplotlib.artist",
    "name": "Artist.set_offsets"
@@ -1466,16 +1550,16 @@
   {
    "is_class": false,
    "is_explicit": false,
-   "module": "matplotlib.cm",
-   "module_short": "matplotlib.cm",
-   "name": "ScalarMappable.set_offsets"
+   "module": "matplotlib.colorizer",
+   "module_short": "matplotlib.colorizer",
+   "name": "_ColorizerInterface.set_offsets"
   },
   {
    "is_class": false,
    "is_explicit": false,
    "module": "matplotlib",
    "module_short": "matplotlib",
-   "name": "ScalarMappable.set_offsets"
+   "name": "_ColorizerInterface.set_offsets"
   }
  ],
  "t0": [

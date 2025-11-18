@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**28:28.395** total execution time for 5 files **from auto_examples/time_series**:
+**15:32.736** total execution time for 5 files **from auto_examples/time_series**:
 
 .. container::
 
@@ -33,17 +33,17 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_auto_examples_time_series_plot_qge_numbacs_vs_scipy_reduced.py` (``plot_qge_numbacs_vs_scipy_reduced.py``)
-     - 13:42.299
+     - 07:03.647
      - 0.0
    * - :ref:`sphx_glr_auto_examples_time_series_plot_dg_numbacs_vs_scipy.py` (``plot_dg_numbacs_vs_scipy.py``)
-     - 08:19.659
+     - 04:06.780
      - 0.0
    * - :ref:`sphx_glr_auto_examples_time_series_plot_qge_time_series.py` (``plot_qge_time_series.py``)
-     - 04:21.449
+     - 02:52.803
      - 0.0
    * - :ref:`sphx_glr_auto_examples_time_series_plot_dg_time_series.py` (``plot_dg_time_series.py``)
-     - 01:14.035
+     - 00:51.805
      - 0.0
    * - :ref:`sphx_glr_auto_examples_time_series_plot_qge_ridge_time_series.py` (``plot_qge_ridge_time_series.py``)
-     - 00:50.954
+     - 00:37.701
      - 0.0

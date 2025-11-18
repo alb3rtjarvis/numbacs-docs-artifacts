@@ -114,8 +114,8 @@ Run flowmap_grid_2D and ftle_grid_2D so warm-up time is not included in comparis
 
  .. code-block:: none
 
-    Flowmap with warm-up took 0.14957 seconds
-    FTLE with warm-up took 0.00383 seconds
+    Flowmap with warm-up took 0.10639 seconds
+    FTLE with warm-up took 0.00117 seconds
 
 
 
@@ -174,13 +174,13 @@ Perform flowmap composition over tspan and compute time series of FTLE.
 
  .. code-block:: none
 
-    Flowmap and FTLE computation (composed flowmap) took 8.55872 seconds
-    Average time for flowmap and FTLE was 0.04279 seconds
-    Average time for flowmap was 0.03853 seconds
-    Average time for FTLE was 0.00427 seconds
+    Flowmap and FTLE computation (composed flowmap) took 5.72626 seconds
+    Average time for flowmap and FTLE was 0.02863 seconds
+    Average time for flowmap was 0.02757 seconds
+    Average time for FTLE was 0.00106 seconds
 
-    Initial flowmap integration and composition took 0.89070 seconds
-    Average time for flowmap composition was 0.03425 seconds
+    Initial flowmap integration and composition took 0.60216 seconds
+    Average time for flowmap composition was 0.02468 seconds
 
 
 
@@ -231,10 +231,10 @@ spatial domain within the functions flowmap_grid_2D and ftle_grid_2D.
 
  .. code-block:: none
 
-    Flowmap and FTLE computation (parallel in space) took 31.92739
-    Average time for flowmap and FTLE was 0.15964 seconds
-    Average time for flowmap was 0.15493 seconds
-    Average time for FTLE was 0.00471 seconds
+    Flowmap and FTLE computation (parallel in space) took 22.26015
+    Average time for flowmap and FTLE was 0.11130 seconds
+    Average time for flowmap was 0.11017 seconds
+    Average time for FTLE was 0.00114 seconds
 
 
 
@@ -312,8 +312,8 @@ for many diagnostic and extraction methods.
 
  .. code-block:: none
 
-    Flowmap and FTLE computation (parallel in time) took 32.94830 seconds
-    Average time for flowmap and FTLE was 0.16474 seconds
+    Flowmap and FTLE computation (parallel in time) took 23.40622 seconds
+    Average time for flowmap and FTLE was 0.11703 seconds
 
 
 
@@ -356,9 +356,9 @@ Compare timings and quantify speedup
  .. code-block:: none
 
                                     total time (n=200)                x speedup     x speedup (per step)
-                     standard                 31.92739                      1.0                      1.0
-                parallel time                  32.9483                     0.97                     0.97
-                  composition                  8.55872                     3.73                     4.14
+                     standard                 22.26015                      1.0                      1.0
+                parallel time                 23.40622                     0.95                     0.95
+                  composition                  5.72626                     3.89                     4.32
 
 
 
@@ -491,7 +491,7 @@ true value.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (1 minutes 14.035 seconds)
+   **Total running time of the script:** (0 minutes 51.805 seconds)
 
 
 .. _sphx_glr_download_auto_examples_time_series_plot_dg_time_series.py:
