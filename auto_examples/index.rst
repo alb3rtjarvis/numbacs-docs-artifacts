@@ -61,7 +61,7 @@ This gallery contains examples for LAVD-based elliptic LCS.
   .. image:: /auto_examples/elliptic_lcs/images/thumb/sphx_glr_plot_bickley_elliptic_lcs_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_elliptic_lcs_plot_bickley_elliptic_lcs.py`
+  :doc:`/auto_examples/elliptic_lcs/plot_bickley_elliptic_lcs`
 
 .. raw:: html
 
@@ -78,7 +78,7 @@ This gallery contains examples for LAVD-based elliptic LCS.
   .. image:: /auto_examples/elliptic_lcs/images/thumb/sphx_glr_plot_qge_elliptic_lcs_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_elliptic_lcs_plot_qge_elliptic_lcs.py`
+  :doc:`/auto_examples/elliptic_lcs/plot_qge_elliptic_lcs`
 
 .. raw:: html
 
@@ -122,7 +122,7 @@ This gallery contains examples for IVD-based elliptic OECS.
   .. image:: /auto_examples/elliptic_oecs/images/thumb/sphx_glr_plot_bickley_elliptic_oecs_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_elliptic_oecs_plot_bickley_elliptic_oecs.py`
+  :doc:`/auto_examples/elliptic_oecs/plot_bickley_elliptic_oecs`
 
 .. raw:: html
 
@@ -139,7 +139,7 @@ This gallery contains examples for IVD-based elliptic OECS.
   .. image:: /auto_examples/elliptic_oecs/images/thumb/sphx_glr_plot_qge_elliptic_oecs_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_elliptic_oecs_plot_qge_elliptic_oecs.py`
+  :doc:`/auto_examples/elliptic_oecs/plot_qge_elliptic_oecs`
 
 .. raw:: html
 
@@ -182,7 +182,7 @@ This gallery contains examples for FTLE fields and FTLE ridges.
   .. image:: /auto_examples/ftle/images/thumb/sphx_glr_plot_bickley_ftle_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_ftle_plot_bickley_ftle.py`
+  :doc:`/auto_examples/ftle/plot_bickley_ftle`
 
 .. raw:: html
 
@@ -199,7 +199,7 @@ This gallery contains examples for FTLE fields and FTLE ridges.
   .. image:: /auto_examples/ftle/images/thumb/sphx_glr_plot_bickley_ftle_ridges_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_ftle_plot_bickley_ftle_ridges.py`
+  :doc:`/auto_examples/ftle/plot_bickley_ftle_ridges`
 
 .. raw:: html
 
@@ -216,7 +216,7 @@ This gallery contains examples for FTLE fields and FTLE ridges.
   .. image:: /auto_examples/ftle/images/thumb/sphx_glr_plot_copernicus_globe_ftle_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_ftle_plot_copernicus_globe_ftle.py`
+  :doc:`/auto_examples/ftle/plot_copernicus_globe_ftle`
 
 .. raw:: html
 
@@ -233,7 +233,7 @@ This gallery contains examples for FTLE fields and FTLE ridges.
   .. image:: /auto_examples/ftle/images/thumb/sphx_glr_plot_dg_ftle_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_ftle_plot_dg_ftle.py`
+  :doc:`/auto_examples/ftle/plot_dg_ftle`
 
 .. raw:: html
 
@@ -250,7 +250,7 @@ This gallery contains examples for FTLE fields and FTLE ridges.
   .. image:: /auto_examples/ftle/images/thumb/sphx_glr_plot_dg_ftle_ridges_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_ftle_plot_dg_ftle_ridges.py`
+  :doc:`/auto_examples/ftle/plot_dg_ftle_ridges`
 
 .. raw:: html
 
@@ -267,7 +267,7 @@ This gallery contains examples for FTLE fields and FTLE ridges.
   .. image:: /auto_examples/ftle/images/thumb/sphx_glr_plot_merra_ftle_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_ftle_plot_merra_ftle.py`
+  :doc:`/auto_examples/ftle/plot_merra_ftle`
 
 .. raw:: html
 
@@ -284,7 +284,7 @@ This gallery contains examples for FTLE fields and FTLE ridges.
   .. image:: /auto_examples/ftle/images/thumb/sphx_glr_plot_merra_ftle_ridges_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_ftle_plot_merra_ftle_ridges.py`
+  :doc:`/auto_examples/ftle/plot_merra_ftle_ridges`
 
 .. raw:: html
 
@@ -301,7 +301,7 @@ This gallery contains examples for FTLE fields and FTLE ridges.
   .. image:: /auto_examples/ftle/images/thumb/sphx_glr_plot_merra_globe_ftle_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_ftle_plot_merra_globe_ftle.py`
+  :doc:`/auto_examples/ftle/plot_merra_globe_ftle`
 
 .. raw:: html
 
@@ -318,7 +318,7 @@ This gallery contains examples for FTLE fields and FTLE ridges.
   .. image:: /auto_examples/ftle/images/thumb/sphx_glr_plot_qge_ftle_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_ftle_plot_qge_ftle.py`
+  :doc:`/auto_examples/ftle/plot_qge_ftle`
 
 .. raw:: html
 
@@ -335,7 +335,7 @@ This gallery contains examples for FTLE fields and FTLE ridges.
   .. image:: /auto_examples/ftle/images/thumb/sphx_glr_plot_qge_ftle_ridges_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_ftle_plot_qge_ftle_ridges.py`
+  :doc:`/auto_examples/ftle/plot_qge_ftle_ridges`
 
 .. raw:: html
 
@@ -386,7 +386,7 @@ This gallery contains examples hyperbolic LCS found using the variational method
   .. image:: /auto_examples/hyp_lcs/images/thumb/sphx_glr_plot_dg_hyp_lcs_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_hyp_lcs_plot_dg_hyp_lcs.py`
+  :doc:`/auto_examples/hyp_lcs/plot_dg_hyp_lcs`
 
 .. raw:: html
 
@@ -403,7 +403,7 @@ This gallery contains examples hyperbolic LCS found using the variational method
   .. image:: /auto_examples/hyp_lcs/images/thumb/sphx_glr_plot_merra_hyp_lcs_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_hyp_lcs_plot_merra_hyp_lcs.py`
+  :doc:`/auto_examples/hyp_lcs/plot_merra_hyp_lcs`
 
 .. raw:: html
 
@@ -446,7 +446,7 @@ This gallery contains examples for iLE fields and hyperbolic OECS.
   .. image:: /auto_examples/hyp_oecs/images/thumb/sphx_glr_plot_bickley_ile_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_hyp_oecs_plot_bickley_ile.py`
+  :doc:`/auto_examples/hyp_oecs/plot_bickley_ile`
 
 .. raw:: html
 
@@ -463,7 +463,7 @@ This gallery contains examples for iLE fields and hyperbolic OECS.
   .. image:: /auto_examples/hyp_oecs/images/thumb/sphx_glr_plot_dg_ile_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_hyp_oecs_plot_dg_ile.py`
+  :doc:`/auto_examples/hyp_oecs/plot_dg_ile`
 
 .. raw:: html
 
@@ -480,7 +480,7 @@ This gallery contains examples for iLE fields and hyperbolic OECS.
   .. image:: /auto_examples/hyp_oecs/images/thumb/sphx_glr_plot_merra_hyp_oecs_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_hyp_oecs_plot_merra_hyp_oecs.py`
+  :doc:`/auto_examples/hyp_oecs/plot_merra_hyp_oecs`
 
 .. raw:: html
 
@@ -497,7 +497,7 @@ This gallery contains examples for iLE fields and hyperbolic OECS.
   .. image:: /auto_examples/hyp_oecs/images/thumb/sphx_glr_plot_merra_ile_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_hyp_oecs_plot_merra_ile.py`
+  :doc:`/auto_examples/hyp_oecs/plot_merra_ile`
 
 .. raw:: html
 
@@ -514,7 +514,7 @@ This gallery contains examples for iLE fields and hyperbolic OECS.
   .. image:: /auto_examples/hyp_oecs/images/thumb/sphx_glr_plot_qge_hyp_oecs_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_hyp_oecs_plot_qge_hyp_oecs.py`
+  :doc:`/auto_examples/hyp_oecs/plot_qge_hyp_oecs`
 
 .. raw:: html
 
@@ -531,7 +531,7 @@ This gallery contains examples for iLE fields and hyperbolic OECS.
   .. image:: /auto_examples/hyp_oecs/images/thumb/sphx_glr_plot_qge_ile_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_hyp_oecs_plot_qge_ile.py`
+  :doc:`/auto_examples/hyp_oecs/plot_qge_ile`
 
 .. raw:: html
 
@@ -579,7 +579,7 @@ flow map composition.
   .. image:: /auto_examples/time_series/images/thumb/sphx_glr_plot_dg_numbacs_vs_scipy_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_time_series_plot_dg_numbacs_vs_scipy.py`
+  :doc:`/auto_examples/time_series/plot_dg_numbacs_vs_scipy`
 
 .. raw:: html
 
@@ -596,7 +596,7 @@ flow map composition.
   .. image:: /auto_examples/time_series/images/thumb/sphx_glr_plot_dg_time_series_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_time_series_plot_dg_time_series.py`
+  :doc:`/auto_examples/time_series/plot_dg_time_series`
 
 .. raw:: html
 
@@ -613,7 +613,7 @@ flow map composition.
   .. image:: /auto_examples/time_series/images/thumb/sphx_glr_plot_qge_numbacs_vs_scipy_reduced_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_time_series_plot_qge_numbacs_vs_scipy_reduced.py`
+  :doc:`/auto_examples/time_series/plot_qge_numbacs_vs_scipy_reduced`
 
 .. raw:: html
 
@@ -630,7 +630,7 @@ flow map composition.
   .. image:: /auto_examples/time_series/images/thumb/sphx_glr_plot_qge_ridge_time_series_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_time_series_plot_qge_ridge_time_series.py`
+  :doc:`/auto_examples/time_series/plot_qge_ridge_time_series`
 
 .. raw:: html
 
@@ -647,7 +647,7 @@ flow map composition.
   .. image:: /auto_examples/time_series/images/thumb/sphx_glr_plot_qge_time_series_thumb.png
     :alt:
 
-  :ref:`sphx_glr_auto_examples_time_series_plot_qge_time_series.py`
+  :doc:`/auto_examples/time_series/plot_qge_time_series`
 
 .. raw:: html
 
